@@ -1,0 +1,16 @@
+{
+  "name": "hermes-agent-book",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hermes Agent 深度解析 — 源码级架构文档",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "mermaid": "^11.4.0",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
