@@ -3,6 +3,7 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 
 export default withMermaid(
   defineConfig({
+    base: '/hermes-book/',
     lang: 'zh-CN',
     title: 'Hermes Agent 深度解析',
     description: '源码级架构拆解，理解 AI Agent 的工程实现',
