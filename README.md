@@ -9,7 +9,7 @@
 
 ## 在线阅读
 
-> TODO: 部署后添加在线阅读链接
+> **[https://xinchenxy.github.io/hermes-book/](https://xinchenxy.github.io/hermes-book/)**
 
 ## 这本书讲什么
 
